@@ -1,23 +1,21 @@
 <div align="center">
 
-  <!-- Banner Dinâmico -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:10B981&height=180§ion=header&text=Fernando%20de%20Melo%20Foga%C3%A7a&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Back-End%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20PostgreSQL%20%26%20Docker&descAlignY=60&descSize=18" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:10B981&height=180§ion=header&text=Fernando%20Foga%C3%A7a&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Back-End%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20PostgreSQL%20%26%20Docker&descAlignY=60&descSize=17" width="100%" alt="Header Banner" />
 
-  <!-- Typing SVG -->
+  <br/>
+
   <a href="https://github.com/fogacafernando">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=10B981¢er=true&vCenter=true&width=720&lines=%5BSYSTEM+STATUS%5D%3A+Building+Robust+Back-End+APIs;Java+%7C+Spring+Boot+%7C+PostgreSQL+%7C+Docker+%7C+Linux;DSM+Student+%40+FATEC+Osasco+%7C+Software+Engineering;Clean+Architecture%2C+Data+Integrity+%26+Containerization" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=10B981¢er=true&vCenter=true&width=700&lines=Building+Robust+Back-End+APIs;Java+%7C+Spring+Boot+%7C+PostgreSQL+%7C+Docker;DSM+Student+%40+FATEC+Osasco;Clean+Architecture+%26+Data+Integrity" alt="Typing SVG" />
   </a>
 
-  <br><br>
+  <br/><br/>
 
-  <!-- Badges de Status & Foco Técnico -->
   <img src="https://img.shields.io/badge/Focus-Back--End_Engineering-0284C7?style=for-the-badge&logo=springboot&logoColor=white&labelColor=111111" alt="Back-End" />
   <img src="https://img.shields.io/badge/Stack-Java_%7C_Spring_Boot_%7C_PostgreSQL-10B981?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=111111" alt="Stack" />
   <img src="https://img.shields.io/badge/FATEC_Osasco-DSM-38BDF8?style=for-the-badge&logo=linux&logoColor=black&labelColor=111111" alt="FATEC" />
 
-  <br><br>
+  <br/><br/>
 
-  <!-- Links de Contato Direto -->
   <a href="https://www.linkedin.com/in/melofernandof/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
