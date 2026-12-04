@@ -4,20 +4,14 @@
 
   <br/>
 
-  <img src="https://img.shields.io/badge/Focus-Back--End_Engineering-0284C7?style=for-the-badge&logo=springboot&logoColor=white&labelColor=111111" alt="Back-End" />
-  <img src="https://img.shields.io/badge/Stack-Java_%7C_Spring_Boot_%7C_PostgreSQL-10B981?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=111111" alt="Stack" />
-  <img src="https://img.shields.io/badge/FATEC_Osasco-DSM-38BDF8?style=for-the-badge&logo=linux&logoColor=black&labelColor=111111" alt="FATEC" />
+  **`🔵 Focus: Back-End Engineering`**  |  **`🟢 Stack: Java • Spring Boot • PostgreSQL`**  |  **`🎓 FATEC Osasco - DSM`**
 
   <br/><br/>
 
-  <a href="https://www.linkedin.com/in/melofernandof/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:melofernando834@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contato_Direto-10B981?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  🔗 **[LinkedIn (Conectar)](https://www.linkedin.com/in/melofernandof/)**   •   ✉️ **[Gmail (Contato Direto)](mailto:melofernando834@gmail.com)**
 
 </div>
+
 ---
 
 ## ⚡ Manifesto & Engenharia Back-End
@@ -36,53 +30,21 @@ Meu foco diário está no ecossistema **Java & Spring Boot**, priorizando:
 
 ## 🛠️ Arsenal Tecnológico & Ferramentas
 
-<table width="100%">
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <h3>🔵 Back-End Core</h3>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=java,spring&perline=2" alt="Back-End Stack" />
-      </p>
-      <sub>Desenvolvimento de APIs RESTful, regras de negócio orientadas a objetos e ecossistema Spring Boot.</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <h3>🟢 Dados & Persistência</h3>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=postgres&perline=1" alt="Databases" />
-      </p>
-      <sub>Modelagem relacional, integridade transacional (ACID), consultas SQL otimizadas e persistência com PostgreSQL.</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <h3>🟡 Containers, SO & Versionamento</h3>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=docker,linux,git,github&perline=4" alt="Infra & Tools" />
-      </p>
-      <sub>Containerização de serviços com Docker, administração e CLI em Linux, e fluxo estruturado com Git e GitHub.</sub>
-    </td>
-  </tr>
-</table>
+| 🔵 Back-End Core | 🟢 Dados & Persistência | 🟡 Containers, SO & Versionamento |
+| :---: | :---: | :---: |
+| **`Java`**   **`Spring Boot`** | **`PostgreSQL`**   **`SQL`** | **`Docker`**   **`Linux`**   **`Git`**   **`GitHub`** |
+| Desenvolvimento de APIs RESTful, regras de negócio orientadas a objetos e ecossistema Spring Boot. | Modelagem relacional, integridade transacional (ACID), consultas SQL otimizadas e persistência com PostgreSQL. | Containerização de serviços com Docker, administração e CLI em Linux, e fluxo estruturado com Git e GitHub. |
 
 ---
 
-## 🚀 Engenharia Aplicada (Projeto em Destaque)
+## 🚀 Engenharia Aplicada (Projetos em Destaque)
 
-<table width="100%">
-  <tr>
-    <td width="100%" valign="top">
-      <h3 align="left">⚙️ Projeto Principal Back-End (Em breve no perfil)</h3>
-      <p><strong>API RESTful & Arquitetura em Camadas com Java e Spring Boot</strong></p>
-      <p>Aplicação Back-End estruturada com <strong>Java e Spring Boot</strong>, persistência relacional em <strong>PostgreSQL</strong> e ambiente totalmente containerizado via <strong>Docker</strong>. Projetada com foco em regras de negócio bem definidas, validações de entrada, tratamento global de exceções e boas práticas de versionamento no GitHub.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Stack-Java_%26_Spring_Boot-0284C7?style=flat-square&labelColor=111111" />
-        <img src="https://img.shields.io/badge/Database-PostgreSQL-10B981?style=flat-square&labelColor=111111" />
-        <img src="https://img.shields.io/badge/Infra-Docker_%26_Linux-38BDF8?style=flat-square&labelColor=111111" />
-      </p>
-      <a href="https://github.com/fogacafernando?tab=repositories">
-        <img src="https://img.shields.io/badge/Explorar_Repositórios_→-111111?style=for-the-badge&logo=github&logoColor=10B981" alt="Ver Repositórios" />
-      </a>
-    </td>
-  </tr>
-</table>
+| 🍽️ FastCooking | 🧠 Treinador de Memorização |
+| :--- | :--- |
+| **Plataforma Full-Stack de Gestão de Pedidos & KDS em Tempo Real** | **Aplicação Web Progressiva para Aprendizado Ativo de Idiomas** |
+| Sistema desenvolvido na **FATEC Osasco** para operação de restaurantes, com comunicação em tempo real via **WebSockets** para o painel da cozinha (KDS), expiração de sessões por QR Code, baixa automática de insumos no início do preparo e testes automatizados integrados ao fluxo de CI/CD. | Ferramenta single-file em **HTML5, CSS3 e JavaScript puro** (zero dependências) para memorização ativa de textos e discursos. Conta com ocultação proporcional de palavras, modos de digitação com feedback visual, síntese de áudio multilíngue com controle de velocidade e persistência local via `localStorage`. |
+| **Stack:** `Python` `FastAPI` `SQLAlchemy` `Alembic` `WebSockets` | **Stack:** `HTML5` `CSS3` `JavaScript (ES6+)` `Web Speech API` `GitHub Pages` |
+| 👉 **[Ver no GitHub](https://github.com/fogacafernando/Fastcooking)** | 🌐 **[Acessar Aplicação Online](https://fogacafernando.github.io/EnglishTraining/)** • 💻 **[Código Fonte](https://github.com/fogacafernando/EnglishTraining)** |
 
 ---
 
@@ -110,3 +72,4 @@ spec:
     institution: "FATEC Osasco - Prefeito Hirant Sanazar"
     degree: "Tecnologia em Desenvolvimento de Software Multiplataforma (DSM)"
     status: "In Progress"
+```
