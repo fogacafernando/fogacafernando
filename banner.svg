@@ -1,0 +1,16 @@
+<svg width="1000" height="190" viewBox="0 0 1000 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+  <path d="M0 0H1000V145C820 195 620 110 420 155C220 200 100 135 0 160V0Z" fill="url(#bg-grad)" />
+  <text x="500" y="78" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    Fernando de Melo Fogaça
+  </text>
+  <text x="500" y="115" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#E2E8F0" text-anchor="middle">
+    Back-End Developer | Java &amp; Spring Boot | PostgreSQL &amp; Docker
+  </text>
+</svg>
